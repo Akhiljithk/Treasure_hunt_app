@@ -7,21 +7,36 @@
     "node": "14.11.0"
   },
   "scripts": {
-    "start": "nodemon ./bin/www"
+    "start": "node ./bin/www"
   },
   "dependencies": {
     "@handlebars/allow-prototype-access": "^1.0.5",
-    "body-parser": "^1.19.0",
-    "cookie-parser": "~1.4.4",
+    "body-parser": "^1.20.3",
+    "cookie-parser": "^1.4.7",
     "debug": "~2.6.9",
-    "express": "~4.16.1",
+    "express": "^4.21.2",
     "express-handlebars": "^5.3.1",
-    "express-session": "^1.17.2",
+    "express-session": "^1.18.1",
     "handlebars": "^4.7.7",
     "hbs": "^4.1.2",
     "http-errors": "~1.6.3",
     "mongoose": "^5.12.14",
-    "morgan": "~1.9.1",
-    "nodemon": "^2.0.7"
-  }
+    "morgan": "~1.9.1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "dotenv": "^16.5.0",
+    "nodemon": "^3.1.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Underemployed/Treasure_hunt_app-edited-.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Underemployed/Treasure_hunt_app-edited-/issues"
+  },
+  "homepage": "https://github.com/Underemployed/Treasure_hunt_app-edited-#readme",
+  "description": ""
 }
